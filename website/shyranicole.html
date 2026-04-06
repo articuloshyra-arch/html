@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkillSync</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- LOGIN -->
+  <div id="loginPage" class="center">
+    <h1>SkillSync</h1>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="mainApp" class="hidden">
+    
+    <!-- NAVBAR -->
+    <nav>
+      <h2>SkillSync</h2>
+      <ul>
+        <li onclick="showPage('dashboard')">Dashboard</li>
+        <li onclick="showPage('courses')">Courses</li>
+        <li onclick="showPage('gigs')">Gigs</li>
+        <li onclick="showPage('profile')">Profile</li>
+        <li onclick="showPage('chat')">Chat</li>
+        <li onclick="logout()">Logout</li>
+      </ul>
+    </nav>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="page">
+      <h2>Dashboard</h2>
+      <div class="card">📚 Courses Progress: 70%</div>
+      <div class="card">💼 Recommended Gigs: 5</div>
+      <div class="card">🔔 Notifications: 2 new</div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="page hidden">
+      <h2>Courses</h2>
+      <div class="card">Web Development Basics</div>
+      <div class="card">Graphic Design Essentials</div>
+      <div class="card">UI/UX Design Course</div>
+    </section>
+
+    <!-- GIGS -->
+    <section id="gigs" class="page hidden">
+      <h2>Gig Marketplace</h2>
+      <div class="card">Build a Website - $50 <button>Apply</button></div>
+      <div class="card">Logo Design - $20 <button>Apply</button></div>
+      <div class="card">Social Media Manager - $30 <button>Apply</button></div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="page hidden">
+      <h2>Profile</h2>
+      <p>Name: Student User</p>
+      <p>Skills: HTML, CSS, Design</p>
+      <p>Rating: ⭐⭐⭐⭐☆</p>
+    </section>
+
+    <!-- CHAT -->
+    <section id="chat" class="page hidden">
+      <h2>Messaging</h2>
+      <div id="chatBox"></div>
+      <input type="text" id="chatInput" placeholder="Type message...">
+      <button onclick="sendMessage()">Send</button>
+    </section>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
